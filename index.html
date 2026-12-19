@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DroidBridge — USB-C Android Explorer & Transfer for Mac</title>
+    <meta
+      name="description"
+      content="Inspect USB-C connected Android devices, explore internal storage and media folders, and transfer photos and videos at high speed with DroidBridge."
+    />
+    <meta property="og:title" content="DroidBridge — USB-C Android Explorer & Transfer for Mac" />
+    <meta
+      property="og:description"
+      content="Inspect USB-C connected Android devices, explore internal storage and media folders, and transfer photos and videos at high speed with DroidBridge."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('droidbridge-theme');
+          if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-white text-[#14171D] dark:bg-[#111317] dark:text-[#EEF0F4] antialiased selection:bg-[#0A66E0]/20 selection:text-[#0A66E0] dark:selection:bg-[#3B82F6]/30 dark:selection:text-[#DBEAFE]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

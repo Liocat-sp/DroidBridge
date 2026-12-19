@@ -1,0 +1,6 @@
+{
+  "name": "DroidBridge",
+  "description": "macOS-style USB-C Android device inspector, file explorer, and high-speed media transfer utility with WebUSB MTP detection and Mac companion scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
